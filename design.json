@@ -1,0 +1,43 @@
+{
+  "niche": "dental-clinic",
+  "tone": "trustworthy, modern, caring",
+  "tagline": "Restore your smile with precision care",
+  "primary_hex": "#2D5A3D",
+  "secondary_hex": "#4A90E2",
+  "accent_hex": "#FF6B6B",
+  "surface_hex": "#F8FAFC",
+  "ink_hex": "#0F172A",
+  "heading_font": "Fraunces",
+  "body_font": "Plus Jakarta Sans",
+  "border_radius": "rounded-2xl",
+  "shadow_style": "shadow-lg shadow-slate-900/5",
+  "brand_initials": "SD",
+  "services": [
+    {
+      "name": "Dental Implants",
+      "short": "Permanent tooth replacement using advanced implant technology.",
+      "benefit": "Restore full chewing function and natural-looking smile."
+    },
+    {
+      "name": "Cosmetic Dentistry",
+      "short": "Transform your smile with veneers, whitening, and smile makeovers.",
+      "benefit": "Achieve a confident, radiant appearance in just a few visits."
+    },
+    {
+      "name": "Root Canal Treatment",
+      "short": "Painless treatment to save infected or damaged teeth.",
+      "benefit": "Preserve your natural tooth and relieve dental pain quickly."
+    },
+    {
+      "name": "Orthodontics",
+      "short": "Clear aligners and braces to straighten teeth discreetly.",
+      "benefit": "Improve alignment and oral health with nearly invisible treatment."
+    },
+    {
+      "name": "Pediatric Dentistry",
+      "short": "Gentle dental care tailored for children's comfort and development.",
+      "benefit": "Establish lifelong healthy habits in a friendly, stress-free environment."
+    }
+  ],
+  "business_hours": "Mon - Sat: By Appointment / Call for Hours"
+}

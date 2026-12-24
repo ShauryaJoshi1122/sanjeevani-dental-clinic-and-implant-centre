@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact & Booking | Sanjeevani Dental Clinic and Implant Centre</title>
+  <meta name="description" content="Contact Sanjeevani Dental Clinic and Implant Centre. Book an appointment, view business hours, location, and get in touch via phone or WhatsApp.">
+  
+  <!-- Open Graph / Social -->
+  <meta property="og:title" content="Contact & Booking | Sanjeevani Dental Clinic and Implant Centre">
+  <meta property="og:description" content="Contact Sanjeevani Dental Clinic and Implant Centre. Book an appointment, view business hours, location, and get in touch via phone or WhatsApp.">
+  <meta property="og:type" content="website">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=Plus+Jakarta+Sans:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;1,200;1,300;1,400;1,500;1,600;1,700&display=swap" rel="stylesheet">
+
+  <!-- TailwindCDN with shared design tokens -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        colors: {
+          primary: '#2D5A3D',
+          secondary: '#4A90E2',
+          accent: '#FF6B6B',
+          surface: '#F8FAFC',
+          ink: '#0F172A'
+        },
+        fontFamily: {
+          heading: ['Fraunces', 'serif'],
+          sans: ['Plus Jakarta Sans', 'sans-serif']
+        }
+      }
+    };
+  </script>
+</head>
+<body class="overflow-x-hidden">
+
+  <!-- ============================ STICKY HEADER ============================ -->
+  <header class="fixed top-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-sm border-b border-slate-100/50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <!-- Brand Mark + Title -->
+      <div class="flex items-center gap-3">
+        <!-- Compact inline SVG icon (stylized tooth) -->
+        <svg class="w-8 h-8 text-primary" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+        </svg>
+        <span class="text-xl font-heading font-bold tracking-tight text-ink">Sanjeevani Dental Clinic and Implant Centre</span>
+      </div>
+
+      <!-- Desktop Nav -->
+      <nav class="hidden md:flex items-center gap-8">
+        <a href="index.html" class="text-slate-600 hover:text-primary transition-colors text-sm font-medium">Home</a>
+        <a href="about.html" class="text-slate-600 hover:text-primary transition-colors text-sm font-medium">About</a>
+        <a href="services.html" class="text-slate-600 hover:text-primary transition-colors text-sm font-medium">Services</a>
+        <a href="reviews.html" class="text-slate-600 hover:text-primary transition-colors text-sm font-medium">Reviews</a>
+        <a href="contact.html" class="text-primary font-medium">Contact</a>
+      </nav>
+
+      <!-- Right CTA Buttons -->
+      <div class="flex items-center gap-3">
+        <a href="tel:094274 09241" class="inline-flex items-center px-4 py-2 border border-primary text-primary text-sm font-medium rounded-full hover:bg-primary/5 transition-all">
+          Call Now
+        </a>
+        <a href="contact.html" class="inline-flex items-center px-4 py-2 bg-primary text-white text-sm font-medium rounded-full hover:bg-accent/90 transition-all">
+          Book Visit
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ============================ MOBILE HAMBurger & DRAWER ============================ -->
+  <div class="mobile-drawer hidden fixed inset-y-0 right-0 w-64 bg-white z-40 transform translate-x-full sm:translate-x-0 overflow-y-auto" id="mobileDrawer">
+    <div class="p-6 border-t border-slate-100/30">
+      <a href="index.html" class="block text-ink text-xl font-heading font-bold mb-8">Sanjeevani Dental Clinic and Implant Centre</a>
+      <nav class="space-y-4">
+        <a href="index.html" class="block text-slate-700 hover:text-primary transition-colors py-2 px-3 rounded text-lg">Home</a>
+        <a href="about.html" class="block text-slate-700 hover:text-primary transition-colors py-2 px-3 rounded text-lg">About</a>
+        <a href="services.html" class="block text-slate-700 hover:text-primary transition-colors py-2 px-3 rounded text-lg">Services</a>
+        <a href="reviews.html" class="block text-slate-700 hover:text-primary transition-colors py-2 px-3 rounded text-lg">Reviews</a>
+        <a href="contact.html" class="block text-primary font-medium py-2 px-3 rounded">Contact</a>
+      </nav>
+      <div class="mt-8 pt-8 border-t border-slate-100/30 flex flex-col sm:flex-row gap-4 items-center justify-between">
+        <a href="tel:094274 09241" class="inline-flex items-center px-4 py-2 border border-primary text-primary text-sm rounded-full">Call Now</a>
+        <a href="contact.html" class="inline-flex items-center px-4 py-2 bg-primary text-white text-sm rounded-full">Book Visit</a>
+      </div>
+    </div>
+  </div>
+
+  <button class="md:hidden fixed right-4 top-4 z-50" id="mobileMenuBtn" aria-label="Open menu">
+    <svg class="w-6 h-6" viewBox="0 0 24 24" fill="currentColor">
+      <path d="M3 6h18M3 12h18M3 18h18"/>
+    </svg>
+  </button>
+
+  <!-- ============================ HERO SECTION ============================ -->
+  <section class="pt-24 pb-16 md:pt-32 md:pb-24">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-2 gap-12 items-center">
+        <div>
+          <p class="text-sm uppercase tracking-wider text-slate-500 mb-4">Contact & Booking</p>
+          <h1 class="text-4xl sm:text-5xl lg:text-6xl font-heading font-bold text-ink leading-tight mb-6">
+            Get in Touch
+          </h1>
+          <p class="text-lg text-slate-600 leading-relaxed mb-8">
+            Have questions or ready to schedule your visit? We're here to help restore your smile with precision care.
+          </p>
+          <!-- Quick Action Cards -->
+          <div class="space-y-3">
+            <a href="tel:094274 09241" class="inline-flex items-center gap-3 px-5 py-3 border border-slate-200 rounded-2xl hover:border-primary hover:bg-primary/5 transition-all text-slate-700 font-medium">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16.53 16.53 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+              </svg>
+              <span>Call: 094274 09241</span>
+            </a>
+            <a href="https://wa.me/919427409241" target="_blank" rel="noopener" class="inline-flex items-center gap-3 px-5 py-3 border border-slate-200 rounded-2xl hover:border-accent hover:bg-accent/5 transition-all text-slate-700 font-medium">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M17 2h5c.6 0 1.1.4 1.1 1v13c0 .7-.4 1.1-1.1 1h-5v-2H7v2H5c-.7 0-1.1-.4-1.1-1V3c0-.7.4-1.1 1.1-1h5v2h2v-2h5v2c0 .7.4 1.1 1.1 1h2v-2zM7 12h2v2H7v-2zm4 0h2v2h-2v-2zm4 0h2v2h-2v-2z"/>
+              </svg>
+              <span>WhatsApp: 919427409241</span>
+            </a>
+            <div class="flex items-center gap-2 px-5 py-3 bg-slate-50 rounded-2xl text-slate-600 text-sm">
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="20" cy="20" r="10"/>
+                <line x1="2" y1="2" x2="22" y2="22"/>
+              </svg>
+              <span>S-15, opp. Bhathiji Mandir, Sanskar Society, Shivam Society, Manjalpur, Vadodara, Gujarat 390011</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Google Maps Embed -->
+        <div>
+          <iframe 
+            width="100%" 
+            height="420" 
+            style="border:0" 
+            loading="lazy" 
+            allowfullscreen 
+            referrerpolicy="no-referrer-when-downgrade" 
+            src="https://maps.google.com/maps?q=Sanjeevani%20Dental%20Clinic%20and%20Implant%20Centre%20S-15%2C%20opp.%20Bhathiji%20Mandir%2C%20Sanskar%20Society%2C%20Shivam%20Society%2C%20Manjalpur%2C%20Vadodara%2C%20Gujarat%20390011&output=embed">
+          </iframe>
+          <p class="mt-4 text-center text-sm text-slate-500">
+            <a href="https://www.google.com/maps/place/Sanjeevani+Dental+Clinic+and+Implant+Centre/data=!4m7!3m6!1s0x395fc5e77220edd9:0x8bb5d494acba694c!8m2!3d22.2775715!4d73.1904285!16s%2Fg%2F11g6mpdsym" target="_blank" rel="noopener" class="underline underline-offset-2 text-primary">Open in Google Maps</a>
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ BOOKING / INQUIRY FORM ============================ -->
+  <section class="py-24 md:py-32 bg-surface">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid md:grid-cols-2 gap-12 items-start">
+        <!-- Form Card -->
+        <div class="space-y-5">
+          <h2 class="text-3xl sm:text-4xl font-heading font-bold text-ink mb-4">Book an Appointment</h2>
+          <p class="text-slate-600 leading-relaxed">Fill in your details and we'll get back to you shortly to confirm your visit.</p>
+
+          <form id="bookingForm" novalidate class="space-y-4">
+            <div>
+              <label for="fullName" class="block text-sm font-medium text-slate-700 mb-2">Full Name</label>
+              <input 
+                type="text" 
+                id="fullName" 
+                name="fullName" 
+                required 
+                autocomplete="name" 
+                class="w-full px-4 py-3 border border-slate-200 rounded-2xl focus:outline-none focus:ring-2 focus:ring-primary transition-colors placeholder-slate-400"
+                placeholder="Enter your full name"
+              >
+            </div>
+            <div>
+              <label for="phone" class="block text-sm font-medium text-slate-700 mb-2">Phone Number</label>
+              <input 
+                type="tel" 
+                id="phone" 
+                name="phone" 
+                autocomplete="tel" 
+                class="w-full px-4 py-3 border border-slate-200 rounded-2xl focus:outline-none focus:ring-2 focus:ring-primary transition-colors placeholder-slate-400"
+                placeholder="Enter your phone number"
+              >
+            </div>
+            <div>
+              <label for="service" class="block text-sm font-medium text-slate-700 mb-2">Select Service</label>
+              <select 
+                id="service" 
+                name="service" 
+                required 
+                class="w-full px-4 py-3 border border-slate-200 rounded-2xl focus:outline-none focus:ring-2 focus:ring-primary transition-colors appearance-none bg-white cursor-pointer"
+              >
+                <option value="" disabled selected>Choose a service</option>
+                <option value="Dental Implants">Dental Implants</option>
+                <option value="Cosmetic Dentistry">Cosmetic Dentistry</option>
+                <option value="Root Canal Treatment">Root Canal Treatment</option>
+                <option value="Orthodontics">Orthodontics</option>
+                <option value="Pediatric Dentistry">Pediatric Dentistry</option>
+              </select>
+            </div>
+            <div>
+              <label for="dateTime" class="block text-sm font-medium text-slate-700 mb-2">Preferred Date & Time</label>
+              <input 
+                type="datetime-local" 
+                id="dateTime" 
+                name="dateTime" 
+                required 
+                class="w-full px-4 py-3 border border-slate-200 rounded-2xl focus:outline-none focus:ring-2 focus:ring-primary transition-colors placeholder-slate-400"
+              >
+            </div>
+            <div>
+              <label for="message" class="block text-sm font-medium text-slate-700 mb-2">Message (Optional)</label>
+              <textarea 
+                id="message" 
+                name="message" 
+                rows="3" 
+                autocomplete="off" 
+                class="w-full px-4 py-3 border border-slate-200 rounded-2xl focus:outline-none focus:ring-2 focus:ring-primary transition-colors resize-none placeholder-slate-400"
+                placeholder="Anything else you'd like us to know?"
+              ></textarea>
+            </div>
+            <button 
+              type="submit" 
+              class="w-full px-6 py-3 bg-primary text-white text-sm font-medium rounded-2xl hover:bg-accent/90 transition-all shadow-lg shadow-slate-900/5"
+            >
+              Submit Request
+            </button>
+          </form>
+        </div>
+
+        <!-- Confirmation / Summary Box -->
+        <div id="confirmationBox" class="hidden space-y-4 p-6 bg-white rounded-2xl shadow-lg shadow-slate-900/5 border border-slate-100/30 min-h-fit">
+          <h3 class="text-xl font-heading font-bold text-ink">Request Submitted</h3>
+          <p id="confirmationMessage" class="text-slate-600 leading-relaxed"></p>
+          
+          <div id="waLinkContainer" class="hidden">
+            <a href="#" id="waConfirmLink" class="inline-flex items-center gap-2 px-4 py-2 bg-primary text-white text-sm rounded-full hover:bg-accent/90 transition-all">
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M17 2h5c.6 0 1.1.4 1.1 1v13c0 .7-.4 1.1-1.1 1h-5v-2H7v2H5c-.7 0-1.1-.4-1.1-1V3c0-.7.4-1.1 1.1-1h5v2h2v-2h5v2c0 .7.4 1.1 1.1 1h2v-2zM7 12h2v2H7v-2zm4 0h2v2H7v-2zm4 0h2v2H7v-2z"/>
+              </svg>
+              Open WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ SERVICES SNIPPET (Quick Reference) ============================ -->
+  <section class="py-24 md:py-32">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-2 gap-6">
+        <!-- Sample service cards for reference -->
+        <div class="p-5 bg-white rounded-2xl shadow-lg shadow-slate-900/5 border border-slate-100/30 hover:shadow-xl transition-shadow">
+          <h3 class="text-xl font-heading font-bold text-primary mb-2">Dental Implants</h3>
+          <p class="text-slate-600">Permanent tooth replacement using advanced implant technology.</p>
+        </div>
+        <div class="p-5 bg-white rounded-2xl shadow-lg shadow-slate-900/5 border border-slate-100/30 hover:shadow-xl transition-shadow">
+          <h3 class="text-xl font-heading font-bold text-primary mb-2">Cosmetic Dentistry</h3>
+          <p class="text-slate-600">Transform your smile with veneers, whitening, and smile makeovers.</p>
+        </div>
+        <div class="p-5 bg-white rounded-2xl shadow-lg shadow-slate-900/5 border border-slate-100/30 hover:shadow-xl transition-shadow">
+          <h3 class="text-xl font-heading font-bold text-primary mb-2">Root Canal</h3>
+          <p class="text-slate-600">Painless treatment to save infected or damaged teeth.</p>
+        </div>
+        <div class="p-5 bg-white rounded-2xl shadow-lg shadow-slate-900/5 border border-slate-100/30 hover:shadow-xl transition-shadow">
+          <h3 class="text-xl font-heading font-bold text-primary mb-2">Orthodontics</h3>
+          <p class="text-slate-600">Clear aligners and braces to straighten teeth discreetly.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ IDENTICAL FOOTER ============================ -->
+  <footer class="bg-ink text-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 border-t border-slate-900/10">
+      <div class="grid md:grid-cols-2 gap-12 mb-8">
+        <!-- Brand Summary -->
+        <div class="sm:col-span-1">
+          <svg class="w-8 h-8 text-primary mb-4" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+          </svg>
+          <h3 class="text-xl font-heading font-bold mb-3">Sanjeevani Dental Clinic and Implant Centre</h3>
+          <p class="text-slate-300 text-sm leading-relaxed">
+            Your trusted partner for comprehensive dental care, from preventive maintenance to advanced implantology and smile transformations.
+          </p>
+        </div>
+
+        <!-- Quick Links -->
+        <div>
+          <h4 class="text-sm font-medium uppercase tracking-wider mb-4">Quick Links</h4>
+          <nav class="space-y-3">
+            <a href="index.html" class="text-slate-300 hover:text-primary transition-colors text-sm">Home</a>
+            <a href="about.html" class="text-slate-300 hover:text-primary transition-colors text-sm">About</a>
+            <a href="services.html" class="text-slate-300 hover:text-primary transition-colors text-sm">Services</a>
+            <a href="reviews.html" class="text-slate-300 hover:text-primary transition-colors text-sm">Reviews</a>
+            <a href="contact.html" class="text-slate-300 hover:text-primary transition-colors text-sm">Contact</a>
+          </nav>
+        </div>
+      </div>
+
+      <!-- Address & Contact -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 pt-8 border-t border-slate-900/10 pb-8">
+        <div>
+          <p class="text-slate-400 text-sm mb-2">📍 Address</p>
+          <p class="text-slate-200 text-sm">S-15, opp. Bhathiji Mandir, Sanskar Society, Shivam Society, Manjalpur, Vadodara, Gujarat 390011</p>
+        </div>
+        <div>
+          <p class="text-slate-400 text-sm mb-2">📞 Phone</p>
+          <p class="text-slate-200 text-sm">094274 09241</p>
+        </div>
+        <div>
+          <p class="text-slate-400 text-sm mb-2">⏰ Hours</p>
+          <p class="text-slate-200 text-sm">Mon - Sat: By Appointment / Call for Hours</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Copyright -->
+    <div class="border-t border-slate-900/10 pt-6 text-center text-slate-400 text-sm">
+      <p>&copy; 2024 Sanjeevani Dental Clinic and Implant Centre. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- ============================ BOTTOM SCRIPTS ============================ -->
+  <script>
+    // Mobile hamburger toggle + slide-down drawer
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileDrawer = document.getElementById('mobileDrawer');
+
+    if (mobileMenuBtn && mobileDrawer) {
+      mobileMenuBtn.addEventListener('click', () => {
+        const isOpen = mobileDrawer.classList.contains('hidden');
+        if (isOpen) {
+          mobileDrawer.classList.remove('hidden');
+          mobileDrawer.classList.add('block');
+        } else {
+          mobileDrawer.classList.add('hidden');
+          mobileDrawer.classList.remove('block');
+        }
+      });
+
+      // Close drawer when a link is clicked
+      mobileDrawer.querySelectorAll('nav a, .mt-8 a').forEach(link => {
+        link.addEventListener('click', () => {
+          mobileDrawer.classList.add('hidden');
+          mobileDrawer.classList.remove('block');
+        });
+      });
+    }
+  </script>
+
+  <script>
+    // Simple IntersectionObserver for scroll reveal — elements stay visible by default if JS lags or already in viewport
+    document.addEventListener('DOMContentLoaded', () => {
+      const revealers = document.querySelectorAll('[data-reveal]');
+      
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.style.opacity = '1';
+            entry.target.style.transform = 'translateY(0)';
+          }
+          // If already visible on load, ensure visibility
+          if (!entry.isIntersecting && entry.intersectionRatio === 0) {
+            // Element not in viewport yet, keep as-is (will animate when scrolled into)
+          }
+        });
+      }, {
+        threshold: 0.1,
+        rootMargin: '0px 0px -50px 0px'
+      });
+
+      revealers.forEach(el => {
+        el.style.opacity = '0';
+        el.style.transform = 'translateY(20px)';
+        el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+        observer.observe(el);
+      });
+    });
+  </script>
+
+  <script>
+    // Floating WhatsApp button
+    const waDigits = '919427409241';
+    const waUrl = `https://wa.me/${waDigits}`;
+    const waButton = document.createElement('a');
+
+    waButton.href = waUrl;
+    waButton.target = '_blank';
+    waButton.rel = 'noopener noreferrer';
+    waButton.className = 'fixed bottom-6 right-6 bg-primary text-white rounded-full p-3 shadow-lg shadow-slate-900/5 hover:bg-accent/90 transition-all z-50';
+    waButton.innerHTML = `
+      <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor">
+        <path d="M17 2h5c.6 0 1.1.4 1.1 1v13c0 .7-.4 1.1-1.1 1h-5v-2H7v2H5c-.7 0-1.1-.4-1.1-1V3c0-.7.4-1.1 1.1-1h5v2h2v-2h5v2c0 .7.4 1.1 1.1 1h2v-2zM7 12h2v2H7v-2zm4 0h2v2H7v-2zm4 0h2v2H7v-2z"/>
+      </svg>
+    `;
+    document.body.appendChild(waButton);
+
+    // Ensure no horizontal overflow on mobile
+    document.body.style.overflowX = 'hidden';
+  </script>
+</body>
+</html>
